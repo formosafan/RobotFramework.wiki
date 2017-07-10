@@ -11,7 +11,7 @@ Robot Framework為一款自動化測試框架，結合python並使用keyword dri
 ### 建議使用文字編輯器 Sublime Text 3
 * [Sublime Text 3 下載](https://www.sublimetext.com/)
 * [套件管理工具Package Control 下載](https://packagecontrol.io/)
-* [Package Control安裝方式說明](https://packagecontrol.io/installation)，找到INSTALLATION > Simple，照說明安裝：
+* [Package Control安裝方式說明](https://packagecontrol.io/installation)，找到 Installation > Simple，照說明安裝：
   1. Click the Preferences > Browse Packages… menu
   2. Browse up a folder and then into the Installed Packages/ folder
   3. Download Package Control.sublime-package and copy it into the Installed Packages/ directory
