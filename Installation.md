@@ -31,7 +31,7 @@ Robot Framework為一款自動化測試框架，結合python並使用keyword dri
   2. 假如安裝時有照上述選擇Add python.exe to Path的話，這段設定環境變數步驟可忽略>>設定Path : 熱鍵Win+Pause>找到Path設定<InstallationDir>;<ScriptsDir>在Path環境變數的一開始(e.g. C:\Python27)
   3. Jython installation(目前沒裝，有需要的人再自行安裝)
   4. IronPython installation(目前沒裝，有需要的人再自行安裝)
-  5. 安裝Robot Framework : 假如沒有多版本的python的話，直接cmd輸入指令pip install robotframework
+  5. 安裝Robot Framework : 假如沒有多版本的python的話，直接cmd輸入指令pip install robotframework (進入D:\Python27\Scripts)
   6. Pip安裝Selenium 2 Library : cmd指令pip install robotframework-selenium2library
   7. Pip驗證方式 : cmd指令pip list，會找到robot framework和robot framework-selenium2library
   8. Pip安裝Robot framework request library : pip install -U requests & pip install -U robotframework-requests
