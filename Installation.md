@@ -38,9 +38,9 @@ Robot Framework為一款自動化測試框架，結合python並使用keyword dri
   9. 設定PYTHONPATH環境變數 : { PYTHON_INSTALLATION_PATH }/Lib/site-packages/Selenium2Library
 ### Headless Webkit - PhantomJS
 * [PhantomJS 下載](http://phantomjs.org/)
-* 解壓縮到自訂路徑，例如 : C:\phantomjs-2.1.1-windows
-* 設定Path環境變數 : 將C:\phantomjs-2.1.1-windows
-* 驗證安裝 : cmd下輸入phantomjs
+* 解壓縮到自訂路徑，例如 : D:\phantomjs-2.1.1-windows
+* 設定Path環境變數 : 將 D:\phantomjs-2.1.1-windows
+* 驗證安裝 : cmd下輸入phantomjs (進入D:\phantomjs-2.1.1-windows\bin\)
 ### Chrome WebDriver
 * 下載 [Chrome WebDriver](https://sites.google.com/a/chromium.org/chromedriver/downloads)
 * 將執行檔放在Python根目錄，例如: C:\Python27
