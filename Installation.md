@@ -24,7 +24,7 @@ Robot Framework為一款自動化測試框架，結合python並使用keyword dri
 * 設定編輯器語法格式 : 
   1. Restart Sublime Text
   2. 點選 Sublime Text 3 > View>Syntax > Rebot Framework Syntax Highlighting
-## Python & 自動化框架 Robot Framework & 其他 Library 安裝
+### Python & 自動化框架 Robot Framework & 其他 Library 安裝
 更詳細步驟可參考此頁面 [連結](https://github.com/robotframework/robotframework/blob/master/INSTALL.rst)，或直接參考下列步驟：
 * [Python2下載](https://www.python.org/downloads/) 
   1. 執行安裝python-2.7.12.msi，在Customize Python 2.7.12 的地方把 Add python.exe to Path 選擇安裝到 local drive
