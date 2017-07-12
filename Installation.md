@@ -35,7 +35,8 @@ Robot Framework為一款自動化測試框架，結合python並使用keyword dri
   6. Pip安裝Selenium 2 Library : cmd指令pip install robotframework-selenium2library
   7. Pip驗證方式 : cmd指令pip list，會找到robot framework和robot framework-selenium2library
   8. Pip安裝Robot framework request library : pip install -U requests & pip install -U robotframework-requests
-  9. 設定PYTHONPATH環境變數 : { PYTHON_INSTALLATION_PATH }/Lib/site-packages/Selenium2Library
+  9. Pip安裝docx2txt：pip install docx2txt
+  10. 設定PYTHONPATH環境變數 : { PYTHON_INSTALLATION_PATH }/Lib/site-packages/Selenium2Library
 ### Headless Webkit - PhantomJS
 * [PhantomJS 下載](http://phantomjs.org/)
 * 解壓縮到自訂路徑，例如 : D:\phantomjs-2.1.1-windows
